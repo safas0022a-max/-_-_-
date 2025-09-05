@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>أقسام المركز</title>
+  <style>
+    body {
+      font-family: 'Tahoma', sans-serif;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      text-align: center;
+      background: linear-gradient(135deg, #f7f9fc, #d6eaf8);
+      color: #333;
+    }
+
+    /* شريط العنوان */
+    .header-bar {
+      background: #0b5885;
+      color: #fff;
+      padding: 10px 15px;
+      font-size: 20px;
+      font-weight: bold;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .overlay {
+      flex: 1;
+      padding: 40px;
+    }
+
+    .departments-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 15px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .dept-box {
+      background: #ffffff;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      transition: transform 0.3s, background 0.3s;
+      width: 180px;
+      height: 140px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 10px;
+      box-sizing: border-box;
+    }
+
+    .dept-box:hover {
+      transform: translateY(-3px);
+      background: #f0f8ff;
+    }
+
+    .dept-code {
+      font-size: 12px;
+      font-weight: bold;
+      color: #666;
+      margin-bottom: 5px;
+    }
+
+    .dept-name {
+      font-size: 14px;
+      font-weight: bold;
+      margin-bottom: 8px;
+      color: #004d80;
+    }
+
+    .dept-contact {
+      font-size: 12px;
+      color: #333;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      text-align: center;
+      flex-wrap: wrap;
+    }
+
+    .dept-contact img {
+      width: 14px;
+      height: 14px;
+      object-fit: contain;
+    }
+
+    /* الفوتر */
+    footer {
+      background: #0b5885;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      font-size: 13px;
+      box-shadow: 0 -2px 6px rgba(0,0,0,0.2);
+      margin-top: 30px;
+    }
+
+    /* Media Query للجوال */
+    @media (max-width: 600px) {
+      .overlay {
+        padding: 15px;
+      }
+
+      .departments-container {
+        grid-template-columns: 1fr; /* خانة واحدة لكل صف */
+        gap: 10px;
+      }
+
+      .dept-box {
+        width: 100%;
+        max-width: none;
+        height: auto;
+        padding: 15px;
+      }
+
+      .dept-name {
+        font-size: 16px;
+      }
+
+      .dept-code {
+        font-size: 14px;
+      }
+
+      .dept-contact {
+        font-size: 14px; /* تكبير النص */
+      }
+
+      .dept-contact img {
+        width: 24px;  /* تكبير الايقونات */
+        height: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- شريط الهيدر -->
+  <div class="header-bar">
+    <div>📌 أقسام المركز</div>
+    <div>✉️ التواصل عبر البريد الإلكتروني للأقسام </div>
+  </div>
+
+  <div class="overlay">
+    <div class="departments-container">
+      <!-- الأقسام مع الإيميلات -->
+      <div class="dept-box">
+        <div class="dept-code">IT</div>
+        <div class="dept-name">تقنية المعلومات</div>
+        <div class="dept-contact">
+          <img src="https://img.icons8.com/ios-filled/50/004d80/new-post.png" alt="email">
+          Has-it-den-c@moh.gov.sa
+        </div>
+      </div>
+      <div class="dept-box">
+        <div class="dept-code">DEN-C</div>
+        <div class="dept-name">مدير مركز طب الأسنان</div>
+        <div class="dept-contact">
+          <img src="https://img.icons8.com/ios-filled/50/004d80/new-post.png" alt="email">
+          den-c-hail@moh.gov.sa
+        </div>
+      </div>
+      <div class="dept-box">
+        <div class="dept-code">HR</div>
+        <div class="dept-name">الموارد البشرية</div>
+        <div class="dept-contact">
+          <img src="https://img.icons8.com/ios-filled/50/004d80/new-post.png" alt="email">
+          Has-hr-den-c@moh.gov.sa
+        </div>
+      </div>
+      <div class="dept-box">
+        <div class="dept-code">REC</div>
+        <div class="dept-name">السجلات الطبية</div>
+        <div class="dept-contact">
+          <img src="https://img.icons8.com/ios-filled/50/004d80/new-post.png" alt="email">
+          Has-rec-den-c@moh.gov.sa
+        </div>
+      </div>
+      <div class="dept-box">
+        <div class="dept-code">IC</div>
+        <div class="dept-name">مكافحة العدوى</div>
+        <div class="dept-contact">
+          <img src="https://img.icons8.com/ios-filled/50/004d80/new-post.png" alt="email">
+          N4-den-ic@moh.gov.sa
+        </div>
+      </div>
+      <div class="dept-box">
+        <div class="dept-code">OPD</div>
+        <div class="dept-name">ادارة العيادات</div>
+        <div class="dept-contact">
+          <img src="https://img.icons8.com/ios-filled/50/004d80/new-post.png" alt="email">
+          Has-opd-den-c@moh.gov.sa
+        </div>
+      </div>
+      <div class="dept-box">
+        <div class="dept-code">MD</div>
+        <div class="dept-name">الإدارة الطبية</div>
+        <div class="dept-contact">
+          <img src="https://img.icons8.com/ios-filled/50/004d80/new-post.png" alt="email">
+          has-Md-den-c@moh.gov.sa
+        </div>
+      </div>
+      <div class="dept-box">
+        <div class="dept-code">CSSD</div>
+        <div class="dept-name">التعقيم</div>
+        <div class="dept-contact">
+          <img src="https://img.icons8.com/ios-filled/50/004d80/new-post.png" alt="email">
+          has-cssd-den-c@moh.gov.sa
+        </div>
+      </div>
+      <div class="dept-box">
+        <div class="dept-code">RSTO</div>
+        <div class="dept-name">إصلاح الأسنان</div>
+        <div class="dept-contact">
+          <img src="https://img.icons8.com/ios-filled/50/004d80/new-post.png" alt="email">
+          has-rsto-den-c@moh.gov.sa
+        </div>
+      </div>
+      <div class="dept-box">
+        <div class="dept-code">ENDO</div>
+        <div class="dept-name">علاج الجذور وعصب الأسنان</div>
+        <div class="dept-contact">
+          <img src="https://img.icons8.com/ios-filled/50/004d80/new-post.png" alt="email">
+          has-endo-den-c@moh.gov.sa
+        </div>
+      </div>
+      <div class="dept-box">
+        <div class="dept-code">DS</div>
+        <div class="dept-name">إدارة مساعدين الأطباء</div>
+        <div class="dept-contact">
+          <img src="https://img.icons8.com/ios-filled/50/004d80/new-post.png" alt="email">
+          has-ds-den-c@moh.gov.sa
+        </div>
+      </div>
+      <div class="dept-box">
+        <div class="dept-code">RAD</div>
+        <div class="dept-name">الأشعة</div>
+        <div class="dept-contact">
+          <img src="https://img.icons8.com/ios-filled/50/004d80/new-post.png" alt="email">
+          has-rad-den-c@moh.gov.sa
+        </div>
+      </div>
+      <div class="dept-box">
+        <div class="dept-code">FMS</div>
+        <div class="dept-name">إدارة المرافق والسلامة</div>
+        <div class="dept-contact">
+          <img src="https://img.icons8.com/ios-filled/50/004d80/new-post.png" alt="email">
+          has-fms-den-c@moh.gov.sa
+        </div>
+      </div>
+      <div class="dept-box">
+        <div class="dept-code">PROS</div>
+        <div class="dept-name">الاستعاضة السنية</div>
+        <div class="dept-contact">
+          <img src="https://img.icons8.com/ios-filled/50/004d80/new-post.png" alt="email">
+          has-pros-den-c@moh.gov.sa
+        </div>
+      </div>
+      <div class="dept-box">
+        <div class="dept-code">PRDIA</div>
+        <div class="dept-name">طب أسنان أطفال</div>
+        <div class="dept-contact">
+          <img src="https://img.icons8.com/ios-filled/50/004d80/new-post.png" alt="email">
+          mas-pedia-den-c@moh.gov.sa
+        </div>
+      </div>
+      <div class="dept-box">
+        <div class="dept-code">QDH</div>
+        <div class="dept-name">الجودة</div>
+        <div class="dept-contact">
+          <img src="https://img.icons8.com/ios-filled/50/004d80/new-post.png" alt="email">
+          quality-den-hail@moh.gov.sa
+        </div>
+      </div>
+      <div class="dept-box">
+        <div class="dept-code">LAB</div>
+        <div class="dept-name">المعمل</div>
+        <div class="dept-contact">
+          <img src="https://img.icons8.com/ios-filled/50/004d80/new-post.png" alt="email">
+          has-lab-den-c@moh.gov.sa
+        </div>
+      </div>
+      <div class="dept-box">
+        <div class="dept-code">STAT</div>
+        <div class="dept-name">الإحصاء</div>
+        <div class="dept-contact">
+          <img src="https://img.icons8.com/ios-filled/50/004d80/new-post.png" alt="email">
+          dent-stat-hail@moh.gov.sa
+        </div>
+      </div>
+      <div class="dept-box">
+        <div class="dept-code">SSIT</div>
+        <div class="dept-name">بريد المستودع</div>
+        <div class="dept-contact">
+          <img src="https://img.icons8.com/ios-filled/50/004d80/new-post.png" alt="email">
+          Has-ssit-sply@moh.gov.sa
+        </div>
+      </div>
+      <div class="dept-box">
+        <div class="dept-code">ORTHO</div>
+        <div class="dept-name">التقويم</div>
+        <div class="dept-contact">
+          <img src="https://img.icons8.com/ios-filled/50/004d80/new-post.png" alt="email">
+          Has-ortho-den-c@moh.gov.sa
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+  </footer>
+
+</body>
+</html>
+
